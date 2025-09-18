@@ -1,0 +1,22 @@
+# Docker
+docker-compose.dev.yml
+docker-compose.override.yml
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
